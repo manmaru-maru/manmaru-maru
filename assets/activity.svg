@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="200" viewBox="0 0 700 200" role="img" aria-labelledby="title">
-  <title id="title">直近30日間のGitHub活動 · 3 件</title>
+  <title id="title">直近30日間のGitHub活動 · 4 件</title>
   <rect width="700" height="200" rx="20" fill="#E4F2FC" stroke="#BED9EC"/>
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#193A53">
     <text x="26" y="36" font-size="21" font-weight="700">直近30日間のGitHub活動</text>
-    <text x="674" y="36" text-anchor="end" font-size="21" font-weight="700" fill="#145F92">3 件</text>
+    <text x="674" y="36" text-anchor="end" font-size="21" font-weight="700" fill="#145F92">4 件</text>
     <path d="M26 66h648 M26 110h648 M26 156h648" stroke="#BED9EC" stroke-width="1"/>
     <rect x="26" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-02 · 0 件</title></rect>
     <rect x="48" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-03 · 0 件</title></rect>
@@ -25,7 +25,7 @@
     <rect x="400" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-19 · 0 件</title></rect>
     <rect x="422" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-20 · 0 件</title></rect>
     <rect x="444" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-21 · 0 件</title></rect>
-    <rect x="466" y="110.0" width="13" height="44.0" rx="3" fill="#1475B8"><title>2026-11-22 · 1 件</title></rect>
+    <rect x="466" y="124.67" width="13" height="29.33" rx="3" fill="#1475B8"><title>2026-11-22 · 1 件</title></rect>
     <rect x="488" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-23 · 0 件</title></rect>
     <rect x="510" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-24 · 0 件</title></rect>
     <rect x="532" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-25 · 0 件</title></rect>
@@ -34,7 +34,7 @@
     <rect x="598" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-28 · 0 件</title></rect>
     <rect x="620" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-29 · 0 件</title></rect>
     <rect x="642" y="151" width="13" height="3" rx="3" fill="#719AB8"><title>2026-11-30 · 0 件</title></rect>
-    <rect x="664" y="66.0" width="13" height="88.0" rx="3" fill="#1475B8"><title>2026-12-01 · 2 件</title></rect>
+    <rect x="664" y="66.0" width="13" height="88.0" rx="3" fill="#1475B8"><title>2026-12-01 · 3 件</title></rect>
     <text x="26" y="180" font-size="14" fill="#3D5D75">11/02</text>
     <text x="674" y="180" text-anchor="end" font-size="14" fill="#3D5D75">12/01 · UTC</text>
   </g>
