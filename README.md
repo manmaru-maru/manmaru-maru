@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/maru-banner.png" alt="淡い水色を背景に座るまる。左右に手描きのヘッドホンとプロジェクター" width="960">
+  <img src="https://raw.githubusercontent.com/manmaru-maru/manmaru-maru/refs/heads/main/assets/maru-banner.png" alt="淡い水色を背景に座るまる。左右に手描きのヘッドホンとプロジェクター" width="960">
 </p>
 
 <h1 align="center">まる｜まるのくらべっこ</h1>
