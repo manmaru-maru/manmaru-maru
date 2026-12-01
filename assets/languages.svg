@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="112" viewBox="0 0 700 112" role="img" aria-labelledby="title">
+  <title id="title">よく使う言語 · 集計データはまだありません</title>
+  <rect width="700" height="112" rx="20" fill="#211A36"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#FFF5E7">
+    <text x="26" y="36" font-size="21" font-weight="700">よく使う言語</text>
+    <circle cx="32" cy="74" r="5" fill="#FFC88D"/>
+    <text x="46" y="80" font-size="16" fill="#E1D7F3">公開リポジトリの言語集計データはまだありません。</text>
+  </g>
+</svg>

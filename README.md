@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="" width="960">
+  <img src="./assets/maru-banner.png" alt="青いショートパンツをはいたまる。左右に手描きのヘッドホンとプロジェクター" width="960">
 </p>
 
 <h1 align="center">まる｜まるのくらべっこ</h1>
@@ -24,3 +24,13 @@
 > 🎬 **[据え置きプロジェクター9機種比較](https://manmaru-maru.hatenablog.com/entry/2026/11/30/142300)**<br>100インチに必要な投写距離、HDMI端子、動画配信への対応を比較。
 
 [比較記事をもっと読む →](https://manmaru-maru.hatenablog.com/archive)
+
+## 📊 GitHubでの活動
+
+<p align="center">
+  <img src="./assets/activity.svg" alt="直近30日間のGitHubコントリビューションを日別に表示" width="700">
+</p>
+
+<p align="center">
+  <a href="https://github.com/manmaru-maru?tab=repositories"><img src="./assets/languages.svg" alt="公開リポジトリのコード量をもとにした言語カード" width="700"></a>
+</p>
