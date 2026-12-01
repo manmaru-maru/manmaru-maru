@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="38" viewBox="0 0 142 38">
+  <rect width="142" height="38" rx="19" fill="#E4F2FC"/>
+  <g fill="none" stroke="#193A53" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 15a9 9 0 0 1 9 9m-9-5a5 5 0 0 1 5 5"/>
+    <path d="M121 19h8m-3-3 3 3-3 3"/>
+  </g>
+  <circle cx="15" cy="24" r="1" fill="#193A53"/>
+  <text x="76" y="24" text-anchor="middle" font-family="Arial, 'Hiragino Sans', Meiryo, sans-serif" font-size="13" font-weight="700" fill="#193A53">RSSで読む</text>
+</svg>

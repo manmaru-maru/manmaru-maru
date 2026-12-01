@@ -11,6 +11,7 @@
   <a href="https://note.com/kigurumi_maru"><img src="./assets/note.svg" alt="note" width="142" height="38"></a>
   <a href="https://x.com/kigurumi_maru"><img src="./assets/x.svg" alt="X（旧Twitter）" width="142" height="38"></a>
   <a href="https://www.threads.com/@kigurumi_maru"><img src="./assets/threads.svg" alt="Threads" width="142" height="38"></a>
+  <a href="https://manmaru-maru.hatenablog.com/rss"><img src="./assets/rss.svg" alt="はてなブログのRSS" width="142" height="38"></a>
 </p>
 
 はてなブログでは、家電や暮らしの道具を比較しています。価格や機能に加えて、使い続ける費用や毎日の手間も調べ、予算や使い方に合う選び方を紹介しています。noteでは、比較記事のほか、生成AIで画像や文章を作りながら気づいたことも書いています。
@@ -23,14 +24,18 @@
 
 > 🎬 **[据え置きプロジェクター9機種比較](https://manmaru-maru.hatenablog.com/entry/2026/11/30/142300)**<br>100インチに必要な投写距離、HDMI端子、動画配信への対応を比較。
 
+> ☕ **[カプセル式コーヒーメーカーの徹底比較](https://manmaru-maru.hatenablog.com/entry/2026/11/28/005636)**<br>本体価格と対応するカプセルの規格、旧型との違いを比較。
+
+> 🖱️ **[はじめてのトラックボール5機種比較（note）](https://note.com/kigurumi_maru/n/nbde7501d835e)**<br>親指操作と人差し指操作の違いを、予算と使い方から比較。
+
 [比較記事をもっと読む →](https://manmaru-maru.hatenablog.com/archive)
 
 ## 📊 GitHubでの活動
 
 <p align="center">
-  <img src="./assets/activity.svg" alt="直近30日間のGitHubコントリビューションを日別に表示" width="700">
+  <img src="https://raw.githubusercontent.com/manmaru-maru/manmaru-maru/refs/heads/main/assets/activity.svg" alt="直近30日間のGitHubコントリビューションを日別に表示" width="700">
 </p>
 
 <p align="center">
-  <a href="https://github.com/manmaru-maru?tab=repositories"><img src="./assets/languages.svg" alt="公開リポジトリのコード量をもとにした言語カード" width="700"></a>
+  <a href="https://github.com/manmaru-maru?tab=repositories"><img src="https://raw.githubusercontent.com/manmaru-maru/manmaru-maru/refs/heads/main/assets/languages.svg" alt="公開リポジトリのコード量をもとにした言語カード" width="700"></a>
 </p>
