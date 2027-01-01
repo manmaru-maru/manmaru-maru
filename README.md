@@ -30,6 +30,10 @@
 
 [比較記事をもっと読む →](https://manmaru-maru.hatenablog.com/archive)
 
+## 🚲 公開中のWebサイト
+
+> 🚲 **[CycleStay Japan（日本語）](https://cycle-stay-japan.pages.dev/ja/)** / **[English](https://cycle-stay-japan.pages.dev/en/)**<br>日本全国のナショナルサイクルルート12路線・475軒のサイクリスト歓迎宿を、客室持ち込み条件や設備から比較できる多言語データベース。
+
 ## 📊 GitHubでの活動
 
 <p align="center">
